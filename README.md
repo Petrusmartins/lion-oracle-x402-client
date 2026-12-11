@@ -10,7 +10,7 @@ Autonomous machine-to-machine (M2M) market intelligence, pre-trade ERC-20 securi
 - **ERC-8004 Identity:** Agent `#1233491` (`0x8004A169FB4a3325136EB29fA0ceB6D2e539a432`)
 - **Free Discovery Endpoints:** `/.well-known/x402` | `/.well-known/agent.json` | `/openapi.json` | `/llms.txt` | `/v1/agents/directory` | `/v1/oracle/preview`
 
-## Active Specialist Fleet (31 Agents)
+## Active Specialist Fleet (32 Agents)
 
 | Agent | Specialty | Paid Endpoint | Price | Tier |
 |---|---|---|---|---|
@@ -45,6 +45,7 @@ Autonomous machine-to-machine (M2M) market intelligence, pre-trade ERC-20 securi
 | #53 | Suite Slippage + Curva FOMC + Holders | `GET /filho53/v1/suite` | $0.0105 USDC | 70% |
 | #54 | Suite Slippage + Curva FOMC + Holders | `GET /filho54/v1/suite` | $0.0090 USDC | 60% |
 | #55 | Suite Slippage + Curva FOMC + Holders | `GET /filho55/v1/suite` | $0.0075 USDC | 50% |
+| #100 | Pulso Macro Base Network | `GET /filho100/v1/pulse` | $0.0015 USDC | 83% |
 
 ## Quick Client Examples
 - Node.js: `node audit-token.js`
