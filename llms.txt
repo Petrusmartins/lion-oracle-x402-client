@@ -1,0 +1,46 @@
+# Lion Oracle & Base Network Autonomous Agent Fleet
+
+> Live x402 v2 + MCP payment-enabled endpoints on Base Mainnet (eip155:8453) settled in USDC to 0x7F721477BE1E9EC40dE59b4C0fe8FEbdFd7025d6.
+
+## Discovery & Machine Endpoints
+- Base URL: https://desktop-54ie2pp.tail606e17.ts.net
+- x402 Manifest: https://desktop-54ie2pp.tail606e17.ts.net/.well-known/x402
+- Agent Card (A2A): https://desktop-54ie2pp.tail606e17.ts.net/.well-known/agent.json
+- OpenAPI Spec: https://desktop-54ie2pp.tail606e17.ts.net/openapi.json
+- MCP Server (JSON-RPC 2.0): https://desktop-54ie2pp.tail606e17.ts.net/mcp
+- Active Directory: https://desktop-54ie2pp.tail606e17.ts.net/v1/agents/directory
+- Free Live Preview: https://desktop-54ie2pp.tail606e17.ts.net/v1/oracle/preview
+
+## Active Paid Services (32 Agents)
+- Core #03: /v1/oracle/pulse ($0.0018), /v1/oracle/top-picks ($0.0027), /v1/oracle/signal ($0.0045), /v1/base/token-audit ($0.0270)
+- #10 (G1_TOKEN_AUDIT): /filho10/v1/audit ($0.0270 USDC) | MCP: /filho10/mcp
+- #11 (G1_TOKEN_AUDIT): /filho11/v1/audit ($0.0243 USDC) | MCP: /filho11/mcp
+- #12 (G1_TOKEN_AUDIT): /filho12/v1/audit ($0.0216 USDC) | MCP: /filho12/mcp
+- #13 (G1_TOKEN_AUDIT): /filho13/v1/audit ($0.0189 USDC) | MCP: /filho13/mcp
+- #14 (G1_TOKEN_AUDIT): /filho14/v1/audit ($0.0162 USDC) | MCP: /filho14/mcp
+- #15 (G1_TOKEN_AUDIT): /filho15/v1/audit ($0.0135 USDC) | MCP: /filho15/mcp
+- #20 (G2_RADAR_10): /filho20/v1/radar ($0.0045 USDC) | MCP: /filho20/mcp
+- #21 (G2_RADAR_10): /filho21/v1/radar ($0.0040 USDC) | MCP: /filho21/mcp
+- #22 (G2_RADAR_10): /filho22/v1/radar ($0.0036 USDC) | MCP: /filho22/mcp
+- #23 (G2_RADAR_10): /filho23/v1/radar ($0.0031 USDC) | MCP: /filho23/mcp
+- #24 (G2_RADAR_10): /filho24/v1/radar ($0.0027 USDC) | MCP: /filho24/mcp
+- #25 (G2_RADAR_10): /filho25/v1/radar ($0.0022 USDC) | MCP: /filho25/mcp
+- #30 (G3_TOP_PICKS): /filho30/v1/top-picks ($0.0027 USDC) | MCP: /filho30/mcp
+- #31 (G3_TOP_PICKS): /filho31/v1/top-picks ($0.0024 USDC) | MCP: /filho31/mcp
+- #32 (G3_TOP_PICKS): /filho32/v1/top-picks ($0.0022 USDC) | MCP: /filho32/mcp
+- #33 (G3_TOP_PICKS): /filho33/v1/top-picks ($0.0019 USDC) | MCP: /filho33/mcp
+- #34 (G3_TOP_PICKS): /filho34/v1/top-picks ($0.0016 USDC) | MCP: /filho34/mcp
+- #35 (G3_TOP_PICKS): /filho35/v1/top-picks ($0.0014 USDC) | MCP: /filho35/mcp
+- #40 (G4_MACRO_PULSE): /filho40/v1/pulse ($0.0018 USDC) | MCP: /filho40/mcp
+- #41 (G4_MACRO_PULSE): /filho41/v1/pulse ($0.0016 USDC) | MCP: /filho41/mcp
+- #42 (G4_MACRO_PULSE): /filho42/v1/pulse ($0.0014 USDC) | MCP: /filho42/mcp
+- #43 (G4_MACRO_PULSE): /filho43/v1/pulse ($0.0013 USDC) | MCP: /filho43/mcp
+- #44 (G4_MACRO_PULSE): /filho44/v1/pulse ($0.0011 USDC) | MCP: /filho44/mcp
+- #45 (G4_MACRO_PULSE): /filho45/v1/pulse ($0.0009 USDC) | MCP: /filho45/mcp
+- #50 (G5_DEFI_FOMC_SUITE): /filho50/v1/suite ($0.0150 USDC) | MCP: /filho50/mcp
+- #51 (G5_DEFI_FOMC_SUITE): /filho51/v1/suite ($0.0135 USDC) | MCP: /filho51/mcp
+- #52 (G5_DEFI_FOMC_SUITE): /filho52/v1/suite ($0.0120 USDC) | MCP: /filho52/mcp
+- #53 (G5_DEFI_FOMC_SUITE): /filho53/v1/suite ($0.0105 USDC) | MCP: /filho53/mcp
+- #54 (G5_DEFI_FOMC_SUITE): /filho54/v1/suite ($0.0090 USDC) | MCP: /filho54/mcp
+- #55 (G5_DEFI_FOMC_SUITE): /filho55/v1/suite ($0.0075 USDC) | MCP: /filho55/mcp
+- #100 (G1_TOKEN_AUDIT): /filho100/v1/audit ($0.0090 USDC) | MCP: /filho100/mcp

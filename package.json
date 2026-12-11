@@ -1,1 +1,19 @@
-{"name":"lion-oracle-x402-client","version":"1.0.0","description":"Ready-to-run x402 & MCP client examples for Lion Oracle & Base Auditor (USDC on Base Mainnet)","main":"audit-token.js","scripts":{"audit":"node audit-token.js"},"dependencies":{"@x402/fetch":"^0.3.0","viem":"^2.21.0"}}
+{
+    "version":  "2.0.0",
+    "name":  "lion-oracle-x402-client",
+    "repository":  "https://github.com/petrusmartins1/lion-oracle-x402-client",
+    "description":  "Official x402 v2 + MCP client and discovery catalog for Lion Oracle \u0026 Base Mainnet Autonomous Agent Fleet (31+ agents, USDC on Base eip155:8453)",
+    "license":  "MIT",
+    "keywords":  [
+                     "x402",
+                     "mcp",
+                     "base",
+                     "usdc",
+                     "erc-8004",
+                     "ai-agents",
+                     "coinbase-cdp",
+                     "defi",
+                     "token-audit"
+                 ],
+    "main":  "audit-token.js"
+}
