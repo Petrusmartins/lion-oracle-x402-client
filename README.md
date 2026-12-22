@@ -6,7 +6,7 @@ Autonomous machine-to-machine (M2M) market intelligence, pre-trade ERC-20 securi
 - **Base URL:** `https://desktop-54ie2pp.tail606e17.ts.net`
 - **Protocol:** `x402` (v2) + Model Context Protocol (`MCP`)
 - **Network:** Base Mainnet (`eip155:8453`) — USDC (`0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`)
-- **Settlement Wallet (payTo):** `0x7F721477BE1E9EC40dE59b4C0fe8FEbdFd7025d6`
+- **Settlement Wallet (payTo):** `0x7F721477BE1e9EC40dE59b4C0fe8FeBdFd7025d6`
 - **ERC-8004 Identity:** Agent `#1233491` (`0x8004A169FB4a3325136EB29fA0ceB6D2e539a432`)
 - **Free Discovery Endpoints:** `/.well-known/x402` | `/.well-known/agent.json` | `/openapi.json` | `/llms.txt` | `/v1/agents/directory` | `/v1/oracle/preview`
 
